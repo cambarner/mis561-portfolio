@@ -1,20 +1,80 @@
-# MIS 561 Portfolio
-Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
+# Camden Barner | Data Visualization Portfolio
+
+## About Me
+
+**Camden Barner** · Aiming for data analyst roles in IT audit, data governance and business analytics
+
+I am an MSA and MSMIS candidate at the University of Arizona's Eller College of Management, graduating December 2026. I turn messy business data into clear recommendations using SQL, Python, Tableau, Power BI and Excel, with a background in accounting that keeps me focused on accurate numbers.
 
 [Tableau Public](https://public.tableau.com/app/profile/camden.barner/vizzes) · [LinkedIn](https://www.linkedin.com/in/camden-barner/)
 
-**Assignments in order**
-1. [Initial E-Commerce Profitability Analysis](#initial-e-commerce-profitability-analysis) (Pt. 1)
-2. [Account Profitability and Service Tiers](#account-profitability-and-service-tiers) (Pt. 2)
-3. [Power BI Training](#power-bi-training)
-4. [Card Portfolio Review - Contactless Readiness](#card-portfolio-review---contactless-readiness) (Pt. 3)
-5. [Card Growth Analysis - Wildcat Rewards Offer](#card-growth-analysis---wildcat-rewards-offer) (Pt. 4)
-6. [Product Pitch with Generative AI in Adobe Express](#product-pitch-with-generative-ai-in-adobe-express)
-7. [Brand Standard Application in Tableau](#brand-standard-application-in-tableau)
+---
+
+## Featured Work
+
+### Put Tables on the margin recovery plan, the only subcategory losing money in every segment
+
+**Client:** Southwest Office Solutions · **For:** VP of Merchandising · **Decision:** which product subcategory to put on the margin recovery plan for the coming fiscal year
+
+**Recommendation:** Put Tables on the plan. It is the only subcategory with a negative profit margin in all three customer segments (-9.25% Consumer, -7.69% Corporate, -7.77% Home Office) and lost $16,937 from 2022 to 2025.
+
+**Built with:** Tableau (relationships across three source sheets, calculated fields, filter actions, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/camden.barner/viz/InitialE-CommerceProfitabilityAnalysis_17967897667540/ProfitbyStateandSubcategory)
+
+### Require manager approval for Inside Sales discounts of 15% or more, which erased $61,030
+
+**Client:** Southwest Office Solutions · **For:** VP of Sales · **Decision:** which single change to make to the FY2026 account service policy
+
+**Recommendation:** Require manager approval before an Inside Sales account's average discount reaches 15%. The 180 Inside Sales accounts at that level erased $61,030 of net contribution, while the 179 below it earned $44,208.
+
+**Built with:** Tableau (calculated fields, discount groups, filter actions, navigation buttons), Excel (cost-to-serve from the Account Service Policy sheet)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/camden.barner/viz/AccountProfitabilityandServiceTiers_17967894607990/AccountProfitabilitybyTier)
+
+### Pilot Wildcat Rewards with Gen Z, where 128 customers qualify at the 670 cutoff
+
+**Client:** Bear Down Bank · **For:** VP of Card Growth · **Decision:** which customer group should receive the Wildcat Rewards pilot mailing
+
+**Recommendation:** Send the pilot to Gen Z. 128 Gen Z customers qualify (FICO 670 or higher, no current Bear Down credit card, debt-to-income under 2.0), the most of any generation and 26% of Gen Z compared with 20% bank-wide. Gen Z also owes about 1.5x its income, so keep the pilot to these 128 and add repayment history before the full launch.
+
+**Built with:** Tableau (FIXED LOD calculations, parameters, filter actions, navigation buttons), Excel
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/camden.barner/viz/CardGrowthAnalysis-WildcatRewardsOffer_17967895739430/WildcatRewardsEligibility)
 
 ---
 
-## Initial E-Commerce Profitability Analysis
+## More Work
+
+**Card Portfolio Review, Contactless Readiness (Tableau).** Recommends replacing 440 non-contactless cards early for about $3,520, since the other 1,253 renew automatically by March 2027. [View on Tableau Public](https://public.tableau.com/app/profile/camden.barner/viz/CardPortfolioReview-ContactlessReadiness_17967896166790/ContactlessCardPortfolio)
+
+**Family Film Audience Analysis, IMDb Ad Package (Tableau).** Rebranded an IMDb dashboard to the IMDb brand standard and found family-friendly movies draw 1.8x the votes per movie of R-rated movies. [View on Tableau Public](https://public.tableau.com/app/profile/camden.barner/viz/FamilyFilmAudienceAnalysis-IMDbAdPackage/IMDbMovies2000to2022)
+
+**Wildcat Rewards Pilot Pitch (Adobe Express).** A pitch asking Bear Down Bank to approve a six-week pilot mailing to 128 qualified Gen Z customers. [View the pitch](https://new.express.adobe.com/id/urn:aaid:sc:US:a9820641-702e-4b17-88bf-cea4461d51c7?accept=true&invite=true&promoid=Z2G1FQKR&mv=other) · [Work sample and PDF in the adobe folder](adobe)
+
+---
+
+## Training and Credentials
+
+**DataCamp Power BI courses:** Introduction to Power BI (Sep 27, 2026), Introduction to DAX in Power BI (Oct 6, 2026), Data Visualization in Power BI (Oct 12, 2026). [Certificates in the power-bi folder](power-bi) · [Power BI story on Tableau Public](https://public.tableau.com/app/profile/camden.barner/viz/PowerBITrainingCertifications-Refined/PowerBITrainingCertificates)
+
+**Adobe Express training:** completed Nov 15, 2026. [adobe folder](adobe)
+
+**AI Fluency: Framework and Foundations (Anthropic).** [Certificate in the ai folder](ai)
+
+---
+
+## How I Use AI
+
+I use Claude (Anthropic) to check my figures and record counts against the data, test Tableau calculations, and get a fast critique of my dashboards before they go to a decision maker. I do not rely on it for the recommendation, the final design choices or any data, images or charts, and I am responsible for every number in my work. [More in the ai folder](ai)
+
+---
+
+## Course Log
+
+Every MIS 561 assignment in the order I completed it.
+
+### Initial E-Commerce Profitability Analysis
 
 **Advancing in Excel and Tableau Pt. 1 · Revised Dec 8, 2026**
 
@@ -28,7 +88,7 @@ AI use: Claude (Anthropic), Dec 6 to 8, 2026, used to check the workbook against
 
 ---
 
-## Account Profitability and Service Tiers
+### Account Profitability and Service Tiers
 
 **Advancing in Excel and Tableau Pt. 2 · Revised Dec 8, 2026**
 
@@ -42,7 +102,7 @@ AI use: Claude (Anthropic), Dec 6 to 8, 2026, used to check the workbook against
 
 ---
 
-## Power BI Training
+### Power BI Training
 
 **DataCamp courses · Sep 27 to Oct 12, 2026**
 
@@ -60,7 +120,7 @@ My use of Power BI focused on learning the tool itself, but also on gaining addi
 
 ---
 
-## Card Portfolio Review - Contactless Readiness
+### Card Portfolio Review - Contactless Readiness
 
 **Advancing in Excel and Tableau Pt. 3 · Dec 8, 2026**
 
@@ -74,7 +134,7 @@ AI use: Claude (Anthropic), Dec 7 to 8, 2026, used to confirm card and customer 
 
 ---
 
-## Card Growth Analysis - Wildcat Rewards Offer
+### Card Growth Analysis - Wildcat Rewards Offer
 
 **Advancing in Excel and Tableau Pt. 4 · Revised Dec 8, 2026**
 
@@ -88,7 +148,7 @@ AI use: Claude (Anthropic), Dec 6 to 8, 2026, used to check the workbook against
 
 ---
 
-## Product Pitch with Generative AI in Adobe Express
+### Product Pitch with Generative AI in Adobe Express
 
 **Nov 15, 2026**
 
@@ -102,7 +162,7 @@ AI use: Claude (Claude Opus 5.5, Anthropic), Nov 15, 2026, used to draft slide t
 
 ---
 
-## Brand Standard Application in Tableau
+### Brand Standard Application in Tableau
 
 **Nov 24, 2026, revised Dec 8, 2026**
 
@@ -113,4 +173,3 @@ Rebranded a public IMDb movie dashboard, then built a brief for Alicia Grant, Ma
 One thing I'd change: I would check the data's grain before building calculations. The data has one row per person per movie, so summing votes directly inflated every total until I fixed it at the movie level.
 
 AI use: Claude (Anthropic) helped write Tableau calculations, verified the votes per movie figures, and drafted text that I reviewed and edited, Nov 24, 2026.
-

@@ -114,6 +114,3 @@ One thing I'd change: I would check the data's grain before building calculation
 
 AI use: Claude (Anthropic) helped write Tableau calculations, verified the votes per movie figures, and drafted text that I reviewed and edited, Nov 24, 2026.
 
----
-
-**Training and credentials:** Power BI certificates in the [power-bi folder](power-bi) · AI Fluency: Framework and Foundations (Anthropic) in the [ai folder](ai)

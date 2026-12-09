@@ -1,12 +1,14 @@
 # Camden Barner | Data Visualization Portfolio
 
-## About Me
+About Me
 
-**Camden Barner** · Aiming for data analyst roles in IT audit, data governance and business analytics
+Camden Barner · Aiming for data analyst roles in analytics, machine learning, IT audit and data governance
 
-I am an MSA and MSMIS candidate at the University of Arizona's Eller College of Management, graduating December 2026. I turn messy business data into clear recommendations using SQL, Python, Tableau, Power BI and Excel, with a background in accounting that keeps me focused on accurate numbers.
+I am an MSA and MSMIS candidate at the University of Arizona's Eller College of Management, graduating December 2026, and a CPA candidate currently studying for the exam. I turn messy business data into clear recommendations using SQL, Python, Tableau, Power BI and Excel, and I am especially interested in machine learning and deep learning: preprocessing data, then fitting and training models to find answers to business problems. As a teaching assistant for a machine learning course, I review and grade student work on topics like class imbalance and feature selection.
 
-[Tableau Public](https://public.tableau.com/app/profile/camden.barner/vizzes) · [LinkedIn](https://www.linkedin.com/in/camden-barner/)
+Next steps: earning additional certifications, gaining hands-on experience in analytics and machine learning, and building on these skills with new projects that will be added to this portfolio.
+
+Tableau Public · LinkedIn
 
 ---
 
